@@ -370,7 +370,9 @@ Whether we like it or not, our language is metaphysical and metaphorical. Perhap
 
 >"Reason" in language!---oh what a deceptive old witch it has been! I fear we shall never be rid of God, so long as we still believe in grammar. -- {% cite nietzsche:1889 %}
 
-One can only speculate how our language and our thinking would have evolved if we had the body of an octopus, whose arms taste and feel largely on their own. Would we still search for one center, one truth, one sun?
+One can only speculate how our language and our thinking would have evolved if we had the body of an octopus, whose arms taste and feel largely on their own. Would we still search for one center, one truth, one sun?[^sun-cult]
+
+[^sun-cult]: With regard to "AI", we must also ask why we humanize the machine, for instance by attributing consciousness to it (i.e., by granting it the same operative mode), or why we conceive of its "intelligence" in all too human terms, even though such "intelligences" have long existed without consciousness in the form of organizations and institutions. Hardly anyone would claim that a company or a university "thinks", and yet one can argue that such organizations contain what we understand by "intelligence". If we were in fact dealing with an entirely different kind of "intelligence", we could hardly assume that it would operate in our limiting language of the sun cult. In this sense, AI systems operate socially, all too socially.
 
 Giving up the sun also changes what progress means. If there is no goal waiting for us, we cannot measure how close we have come to it. We can only look back and say what we have left behind: a society without slavery is not closer to the *essence of the human being*, but it is less cruel than the one before it. And this is why knowledge and freedom belong together. If knowledge grows by finding better descriptions, it depends on people being free to propose them and to contest the old ones. Conversely, every new description widens the space of what we can imagine and do. Where only one vocabulary is permitted, both come to a halt.
 
