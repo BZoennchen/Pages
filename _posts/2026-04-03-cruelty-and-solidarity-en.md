@@ -488,6 +488,11 @@ These are *bread-and-butter questions* of politics, and it is precisely there, n
 
 [^4]: What is meant is, on the one hand, the shifting of collective conflicts and structural problems into the realm of individual adaptation, exhaustion, or technical necessity, so that joint shaping and political dispute do not even appear as an option; and, on the other hand, a form of merely performative dispute in which politics degenerates into a show fight between hostile camps and political energy exhausts itself not in concrete action but in spectacular outrage and the humiliation of the opponent.
 
+With Bernard Stiegler, one could say: when platforms and algorithms siphon off our attention, what is at stake is not the loss of an abstract "Being", but the concrete *proletarianization*[^proletarianization] of judgment, memory, and the knowledge of how to live (*savoir-vivre*).
+Stiegler preserves the sharpness of Heidegger's diagnosis of crisis but rejects the powerlessness of his cultural criticism, and thus moves considerably closer to Rorty's pragmatic hope that social conditions can indeed be rebuilt through new practices, education, and institutions {% cite stiegler:2015 %}.
+
+[^proletarianization]: Stiegler extends the Marxist concept of proletarianization beyond wage labor: for him, it denotes the gradual loss of knowledge through its externalization into technical systems. Just as the industrial machine took from the artisan the knowledge of how to make things (*savoir-faire*), the consumer industry displaced the knowledge of how to live (*savoir-vivre*). Digital platforms and AI systems now threaten to expropriate even the knowledge of how to reflect and theorize (*savoir-théoriser*).
+
 And since for Rorty progress is the capacity to allow one's own final vocabulary to be expanded by that of the other, through literature and encounters (*sentimental education*), algorithms that isolate us in echo chambers destroy precisely this capacity for empathy.
 He would probably reject digital surveillance as a new form of cruelty that prevents solidarity.
 
