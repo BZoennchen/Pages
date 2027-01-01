@@ -415,7 +415,13 @@ To this end, however, pupils and students must be able to imagine a form of life
 
 Yet if these young people are merely being "made fit" for entry into society---for instance, by encountering a market logic shaped by dominance and competition---schools and universities lose this quality.
 
-This at times naively appearing hope---this project of continuation---gains contour where genuine encounters take place in the *lifeworld*.
+Large language models now outperform most people at some formal tasks, especially where their results can be checked.[^ai-math] They write programs that find solutions which no single human being can survey any longer, and which even the machine itself cannot keep "in view". Thus we arrive more and more often at answers that work before we can say why.
+
+[^ai-math]: AlphaEvolve, for example, a system based on language models, was applied to 67 mathematical problems; in most cases it rediscovered the best known solution, and in several it found a better one {% cite georgiev:2025 %}. In April 2026, the roughly 60-year-old Erdős problem #1196 was marked as solved. The proof goes back to a prompt that a 23-year-old amateur gave to GPT-5.4 Pro, and it was formally verified in the proof assistant Lean. According to the mathematician Jared Lichtman, however, the raw output was so poor that it took an expert to understand what the model was trying to say. Terence Tao also warns of survivor bias, since only the successful attempts are reported {% cite zota:2026 %}.
+
+This strikes at the self-image of the modern university, which understood itself as a place of discovery. It does not strike at Rorty's image of the university; on the contrary, if it is precisely its commercial face that can be automated, the other face emerges all the more clearly. Its task would then be to irritate, to ask which problems are worth solving, and to translate solutions that are not its own in such a way that as many people as possible can understand and doubt them. For an answer that no one understands is not knowledge but an oracle.
+
+Where institutions fail to provide this irritation, everyday life sometimes steps in, and with it a seemingly naive hope that takes shape only in concrete encounters.
 On account of my physical impairment, I possess the paradoxical privilege of evoking in others a *suspicion of humiliation*: the mere appearance of my body leads others to assume that cruelty must inevitably have been done to me.
 Even when these projections rest on stereotyped prejudices, they reveal the human capacity for empathy.
 The suspicion is plausible, and not wrong.
@@ -641,7 +647,13 @@ Besides the economic dangers to which people find themselves involuntarily expos
 "AI" as a socio-technological phenomenon does not humiliate (only) because it can emulate many (cognitive) human abilities---other technologies achieved that long ago.
 It humiliates people because it makes everything that is dear and valuable to them look pale and powerless.
 
-This is not a condemnation of technology in and of itself, but a reminder of what is at stake.
+And yet human existence differs from that of the machine, no matter whether we ascribe consciousness to it or not.
+We can suffer. We grow older. We lose people we love. We can end up in prison or make utter fools of ourselves. We project images of ourselves and watch them fade.
+This does not describe an essence of the human being, but its situation: we are vulnerable, and we cannot start over.
+A machine can write about all of this, often even aptly, but it has nothing to lose in doing so.
+Perhaps our dignity lies not in what we can do better, but in what can happen to us.
+
+None of this is a condemnation of technology in and of itself, but a reminder of what is at stake.
 Progress has many faces and is built into many stories.
 Today it is one very particular story that we hear from a powerful and loud part of the futurists of the present.
 Once again they promise a utopia that the ordinary citizen is supposedly no longer capable of shaping; a utopia that supposedly cannot be reached by democratic means; a utopia that justifies the cruelty of today by the pleasure of tomorrow.
